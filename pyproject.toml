@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repopulse"
+version = "0.1.0"
+description = "CLI & Python library that audits any GitHub repo's README, issues, and setup friction in 5 seconds and outputs an actionable conversion score."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+repopulse = "repopulse.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
